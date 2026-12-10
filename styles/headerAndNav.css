@@ -1,6 +1,9 @@
 header {
     background-image: linear-gradient(dodgerblue, blue);
+    width: 100vw;
     height: 70px;
+    position: fixed;
+    top: 0;
 }
 
 /* LOGO */

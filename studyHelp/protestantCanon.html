@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- HEAD -->
+
+<head>
+
+    <!-- META TAGS-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="../styles/all.css">
+    <link rel="stylesheet" href="../styles/headerAndNav.css">
+    <link rel="stylesheet" href="../styles/bookChapter.css"> <!-- change this on each page. -->
+    <link rel="stylesheet" href="../styles/footer.css">
+
+    <!-- FAVICON -->
+
+    <link rel="icon" href="../images/icon.png">
+
+    <!-- TITLE -->
+
+    <title>Protestant Canon</title>
+
+</head>
+
+<!-- BODY-->
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo"><a href="../../index.html"><span class="logo1">Apocryphal</span> <span class="logo2">Library</span></a></div>
+
+        <ul>
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../index.html">Library</a></li>
+            <li><a href="../../dictionary/index.html">Dictionary</a></li>
+            <li><a href="../../q&a/index.html">Q&A</a></li>
+            <li><a href="../../study help/index.html" class="active">Study Help</a></li>
+            <li><a href="#">Help</a></li>
+        </ul>
+
+        <div class="openMenuIcon" onclick="openMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav id="navMenu">
+
+        <div class="closeMenuIcon" onclick="closeMenu()">
+            <div></div>
+            <div></div>
+        </div>
+
+        <div class="menuLinks">
+
+            <a href="../../index.html">Home</a>
+            <a href="../index.html">Library</a>
+            <a href="../../dictionary.html">Dictionary</a>
+            <a href="../../q&a.html">Q&A</a>
+            <a href="../../study help.html" class="active">Study Help</a>
+            <a href="helpIndex.html">Help</a>
+
+        </div>
+
+    </nav>
+
+    <!-- MAIN CONTENT-->
+
+    <main>
+
+        <div class="container">
+            
+            <div class="div1"><a href="index.html"><p class="smallScreen">&lt;-- Last Chapter</p><p class="largeScreen">&lt;</p></p></a></div>
+            
+            <div class="div2">
+                
+                <div>
+                    
+                    <p><a href="../index.html">Protestant Canon</a></p>
+
+                    <p><a href="#">66 Books</a></p>
+
+                </div>
+
+                <div class="moreInfo" onclick="showToggle()">
+
+                    <p id="moreInfo">More Info</p>
+
+                    <div id="hiddenInfo">
+
+                        <p>* indicates a book is not in the Protestant canon</p>
+
+                        <p>** indicates a book is in the appendix of the canon in question.</p>
+
+                        <p>*** indicates that a book is not in the Protestant, Catholic, or Eastern Orthodox canons.</p>
+
+                        <p>/ indicates the text is in the Protestant canon but not the canon in question.</p>
+
+                    </div>
+
+                </div>
+
+                <h2 class="division">Old Testament</h2>
+
+                <p>&bull; Genesis</p>
+
+                <p>&bull; Exodus</p>
+
+                <p>&bull; Leviticus</p>
+
+                <p>&bull; Numbers</p>
+
+                <p>&bull; Deuteronomy</p>
+
+                <p>&bull; Joshua</p>
+
+                <p>&bull; Judges</p>
+
+                <p>&bull; Ruth</p>
+
+                <p>&bull; 1 Samuel</p>
+
+                <p>&bull; 2 Samuel</p>
+
+                <p>&bull; 1 Kings</p>
+
+                <p>&bull; 2 Kings</p>
+
+                <p>&bull; 1 Chronicles</p>
+
+                <p>&bull; 2 Chronicles</p>
+
+                <p>&bull; Ezra</p>
+
+                <p>&bull; Nehemiah</p>
+
+                <p>&bull; Esther</p>
+
+                <p>&bull; Job</p>
+
+                <p>&bull; Psalms</p>
+
+                <p>&bull; Proverbs</p>
+
+                <p>&bull; Ecclesiastes</p>
+
+                <p>&bull; Song of Solomon</p>
+
+                <p>&bull; Isaiah</p>
+
+                <p>&bull; Jeremiah</p>
+
+                <p>&bull; Lamentations</p>
+
+                <p>&bull; Ezekiel</p>
+
+                <p>&bull; Daniel</p>
+
+                <p>&bull; Hosea</p>
+
+                <p>&bull; Joel</p>
+
+                <p>&bull; Amos</p>
+
+                <p>&bull; Obadiah</p>
+
+                <p>&bull; Jonah</p>
+
+                <p>&bull; Micah</p>
+
+                <p>&bull; Nahum</p>
+
+                <p>&bull; Habakkuk</p>
+
+                <p>&bull; Zephaniah</p>
+
+                <p>&bull; Haggai</p>
+
+                <p>&bull; Zechariah</p>
+
+                <p>&bull; Malachi</p>
+
+                <h2 class="division">New Testament</h2>
+
+                <p>&bull; Matthew</p>
+
+                <p>&bull; Mark</p>
+
+                <p>&bull; Luke</p>
+
+                <p>&bull; John</p>
+
+                <p>&bull; Acts</p>
+
+                <p>&bull; Romans</p>
+
+                <p>&bull; 1 Corinthians</p>
+
+                <p>&bull; 2 Corinthians</p>
+
+                <p>&bull; Galatians</p>
+
+                <p>&bull; Ephesians</p>
+
+                <p>&bull; Philippians</p>
+
+                <p>&bull; Colossians</p>
+
+                <p>&bull; 1 Thessalonians</p>
+
+                <p>&bull; 2 Thessalonians</p>
+
+                <p>&bull; 1 Timothy</p>
+
+                <p>&bull; 2 Timothy</p>
+
+                <p>&bull; Titus</p>
+
+                <p>&bull; Philemon</p>
+
+                <p>&bull; Hebrews</p>
+
+                <p>&bull; James</p>
+
+                <p>&bull; 1 Peter</p>
+
+                <p>&bull; 2 Peter</p>
+
+                <p>&bull; 1 John</p>
+
+                <p>&bull; 2 John</p>
+
+                <p>&bull; 3 John</p>
+
+                <p>&bull; Jude</p>
+
+                <p>&bull; Revelation</p>
+
+            </div>
+
+            <div class="div3"><a href="index.html"><p class="smallScreen">Next Chapter --&gt;</p><p class="largeScreen">&gt;</p></a></div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+
+
+    </footer>
+
+    <script src="../scripts/chapter.js"></script>
+
+</body>
+
+</html>

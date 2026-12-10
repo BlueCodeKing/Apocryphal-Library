@@ -11,3 +11,8 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
+
+main {
+    min-height: calc(100dvh - 70px);
+    margin-top: 70px;
+}

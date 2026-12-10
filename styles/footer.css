@@ -1,0 +1,93 @@
+footer {
+    background-color: #333;
+    color: white;
+}
+
+footer div.bookLinks {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+}
+
+footer div p.popularBooks {
+    font-size: 30px;
+    margin: 20px 0 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+footer div.bookLinks div.column {
+    display: none;
+}
+
+footer div.bookLinks div.column:first-child {
+    displaY: block;
+}
+
+footer div.bookLinks p a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;
+    display: block;
+    transition: .3s;
+}
+
+footer div.bookLinks p a:hover {
+    color: dodgerblue;
+}
+
+footer p.copyright {
+    text-align: center;
+    padding: 15px 10px;
+    margin: 0;
+}
+
+@media (min-width: 650px) {
+
+    footer div.bookLinks {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    footer div.bookLinks div.column:nth-child(2) {
+        display: block;
+    }
+
+}
+
+@media (min-width: 800px) {
+
+    footer div.bookLinks {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    footer div.bookLinks div.column:nth-child(3) {
+        display: block;
+    }
+
+}
+
+@media (min-width: 1100px) {
+
+    footer div.bookLinks {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    footer div.bookLinks div.column:nth-child(4) {
+        display: block;
+    }
+
+}
+
+@media (min-width: 1500px) {
+
+    footer div.bookLinks {
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+
+    footer div.bookLinks div.column:nth-child(5) {
+        display: block;
+    }
+
+}
