@@ -83,6 +83,13 @@ div.container div#hiddenInfo {
     font-size: 20px;
 }
 
+div.container div.div2 > p.heading1 {
+    text-align: center;
+    font-size: 21px;
+    font-weight: bold;
+    padding: 12px 10px 0;
+}
+
 div.container div.div2 > p {
     color: white;
     padding: 8px;
@@ -166,6 +173,10 @@ div.container h2.division {
 
     div.container div.div2 > p {
         font-size: 25px;
+    }
+
+    div.container div.div2 > p.heading1 {
+        font-size: 30px;
     }
 
 }
@@ -282,6 +293,10 @@ div.container h2.division {
 
     div.container div#hiddenInfo {
         font-size: 35px;
+    }
+
+    div.container div.div2 > p.heading1 {
+        font-size: 40px;
     }
 
     div.container div.div2 > p {
